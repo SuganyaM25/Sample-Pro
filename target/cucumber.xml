@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="Cucumber" time="0.329" tests="1" skipped="0" failures="1" errors="0" timestamp="2025-12-23T17:49:27.828448600Z">
+<testcase classname="Login functionality for omrbranch.com" name="Valid login with correct credentials" time="0.056">
+<failure/>
+<system-out><![CDATA[
+Given user is on the login page.............................................undefined
+When user enters valid username and password................................skipped
+And clicks on the login button..............................................skipped
+Then user should be navigated to the dashboard successfully.................skipped
+]]></system-out>
+</testcase>
+</testsuite>
